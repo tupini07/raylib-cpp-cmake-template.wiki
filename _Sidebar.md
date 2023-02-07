@@ -1,4 +1,7 @@
 - [[Home]]
-- [[Building the application]]
-  - [[Building for Windows]]
+- Getting started
+  - [[Getting the template code on your PC]]
+  - [[Getting your environment ready]]
+  - [[Building the application]]
+    - [[Building for Windows]]
 - [[Made with this template]]
