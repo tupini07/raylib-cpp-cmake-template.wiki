@@ -1,5 +1,4 @@
 - [[Home]]
-- [[Getting Started]]
 - [[Building the application]]
   - [[Building for Windows]]
 - [[Made with this template]]
