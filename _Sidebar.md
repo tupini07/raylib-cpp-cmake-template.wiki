@@ -3,5 +3,5 @@
   - [[Getting the template code on your PC]]
   - [[Getting your environment ready]]
   - [[Building the application]]
-    - [[Building for Windows]]
+    - [[Building on Windows]]
 - [[Made with this template]]
